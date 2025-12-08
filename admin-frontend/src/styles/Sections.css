@@ -1,0 +1,54 @@
+/* styles/Sections.css */
+.section-list {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.section-item {
+background-color: #fff;
+padding: 12px 16px;
+border-radius: 6px;
+box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.section-item h4 {
+margin: 0 0 6px 0;
+}
+
+.section-item p {
+margin: 4px 0;
+}
+
+.section-item img {
+max-width: 100%;
+border-radius: 4px;
+margin-top: 6px;
+}
+
+.section-form {
+display: flex;
+flex-direction: column;
+gap: 10px;
+max-width: 500px;
+}
+
+.section-form input,
+.section-form textarea {
+padding: 8px 10px;
+border-radius: 4px;
+border: 1px solid #dcdde1;
+}
+
+.section-form button {
+padding: 8px 10px;
+border: none;
+border-radius: 4px;
+background-color: #44bd32;
+color: white;
+cursor: pointer;
+}
+
+.section-form button:hover {
+background-color: #4cd137;
+}
